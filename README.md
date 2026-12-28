@@ -37,7 +37,7 @@ A comprehensive skill assessment and gap analysis platform built with React and 
 
 1. **Clone and install dependencies:**
 ```bash
-git clone <repository-url>
+git clone https://github.com/atreyakamat/SkillForge.git
 cd SkillForge
 npm run install:all
 ```
